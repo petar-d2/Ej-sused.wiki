@@ -3,7 +3,7 @@
 ## Fakultet elektrotehnike i računarstva
 # EjSused
 
-##### Tim: <TG14.3>
+##### Tim: **TG14.3**
 ##### Tigrići
 
 ##### Nastavnik: Vlado Sruk

@@ -43,4 +43,6 @@
 |  4.1 | Dodavanje opisa tehničkih zahtjeva u opis arhitekture| Mirko Bušić| 15.11.2024|
 |  4.2 | Revizija i lektoriranje |Lucijan Grgić| 15.11.2024|
 |  4.3 | Promjena tablice aktivnosti |Mirko Bušić| 15.11.2024|
+|  4.4 | Klarifikcija oko Rendera |Petar Dušević| 15.11.2024|
+|  4.5 | Popravak tipfelera |Mirko Bušić| 15.11.2024|
 

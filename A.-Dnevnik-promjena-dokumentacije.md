@@ -30,6 +30,10 @@
 |  2.8 | Promjena prikaza aktivnosti grupe na zahtjev |Petar Dušević| 15.11.2024 |
 |  2.9 | Dodavanje još poglavlja u opis projektnog zadatka |Mirko Bušić| 15.11.2024 |
 |  3.0 | Ispravljene pogreške u opisu projektnog zadatka|Vanja Vukmanović | 15.11.2024 |
-|  3.2 | Uređivanje specifikacija zahtjeva sustava |Jakov Piljek | 15.11.204 |
+|  3.2 | Uređivanje specifikacija zahtjeva sustava |Jakov Piljek | 15.11.2024 |
 |  3.3 | Uređivanje UC-ova | Lucijan Grgić | 15.11.2024 |  
+|  3.4 | Završeno uređivanje UC-ova | Lucijan Grgić | 15.11.2024 |
+|  3.5 | Dodana tablica UC-ova i funkcijskih zahtjeva |Lucijan Grgić| 15.11.2024 |
+|  3.6 | Pojašnjen zahtjev F-022 |Lucijan Grgić| 15.11.2024 |
+|  3.7 | Promijenjen naziv jednog funkcijskog zahtjeva |Lucijan Grgić| 15.11.2024|
 

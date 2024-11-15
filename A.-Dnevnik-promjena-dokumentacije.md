@@ -42,5 +42,5 @@
 |  4.0 | Uređivanje specifikacija zahtjeva sustava 4 promjene|Jakov Piljek| 15.11.2024|
 |  4.1 | Dodavanje opisa tehničkih zahtjeva u opis arhitekture| Mirko Bušić| 15.11.2024|
 |  4.2 | Revizija i lektoriranje |Lucijan Grgić| 15.11.2024|
-|  4.3 | Promjena tablice aktivnosti |Lucijan Grgić| 15.11.2024|
+|  4.3 | Promjena tablice aktivnosti |Mirko Bušić| 15.11.2024|
 

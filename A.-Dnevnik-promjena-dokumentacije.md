@@ -1,0 +1,31 @@
+| Rev. | Opis promjene/dodatka | Autori  | Datum      |
+| ---- |:--------------------- |:------- |:---------- |
+|  0.1 | Napravljen Home with sa 1 revizijom  |Mirko Bušić| 2.11.2024 |
+|  0.2 |   Created footer       |  Mirko Bušić       | 2.11.2024. |
+|   0.3  | Izrada stranice: Analiza zahtjeva sa funkcionalnim i nefunkcionalnim zahtjevima ja 6 revizija   |   Mirko Bušić    |        2.11.2024.    |
+|  0.4 | Dodani UC obrasci |Mirko Bušić| 2.11.2024 |
+|  0.5 | Revizije UC obrazaca  |Mirko Bušić| 3.11.2024 |
+|  0.6 | Dodana Arhitektura i prikazom baze sa 2 revizije |Lucijan Grgić| 4.11.2024 |
+|  0.7 | Ubačena relacijska shema za dijagram baze podataka |Lucijan Grgić| 5.11.2024 |
+|  0.8 | Dodatak UC dijagrama i sekvencijskih dijagrama sa 2 revizije |Jakov Piljek| 6.11.2024 |
+|  0.9 | Dijagram razreda i promjene dosadašnjih shema | Lucijan Grgić | 6.11.2024 |
+|  1.0 | Ažuriranje tablica po shemi | Lucijan Grgić | 10.11.2024 |
+|  1.1 | Podjela dijagrama razreda | Lucijan Grgić | 10.11.2024 |
+|  1.2 | Dodan relacijski dijagram sa 1 revizijom | Lucijan Grgić | 12.11.2024 |
+|  1.3 | Dodan opis arhitekture sa 1 revizijom | Tin Salopek | 13.11.2024 |
+|  1.4 | Dodan opis projektnog zadatka | Tin Salopek | 13.11.2024 |
+|  1.5 | Ažuriranje obrazaca |Jakov Piljek| 13.11.2024 |
+|  1.6 | Promjena opisa arhitekture |Tin Salopek| 14.11.2024 |
+|  1.7 | Dodavanje opisa baze podataka |Lucijan Grgić| 14.11.2024 |
+|  1.8 | Dodatak skice u arhitekturu |Tin Salopek| 14.11.2024 |
+|  1.9 | Uređenje opisa aplikacije |Lucijan Grgić| 14.11.2024 |
+|  2.0 | Dodani opisi ispod dijagrama sa 1 revizijom |Jakov Piljek| 15.11.2024 |
+|  2.1 | Brisanje template teksta ukupno 5 promjena|Lucijan Grgić| 15.11.2024 |
+|  2.2 | Dodatak u arhitekturu kao u template-u|Tin Salopek| 15.11.2024 |
+|  2.3 | Promjene arhitektura |Tin Salopek| 15.11.2024 |
+|  2.4 | Promjena dijagrama razreda |Lucijan Grgić| 15.11.2024 |
+|  2.5 | Promjena prikaza aktivnosti grupe sa još 2 revizije |Mirko Bušić| 15.11.2024 |
+|  2.6 | Unos literature |Mirko Bušić| 15.11.2024 |
+|  2.7 | Promjena prikaza aktivnosti grupe na zahtjev |Mirko Bušić| 15.11.2024 |
+|  2.8 | Promjena prikaza aktivnosti grupe na zahtjev |Petar Dušević| 15.11.2024 |
+

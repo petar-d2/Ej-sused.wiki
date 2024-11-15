@@ -36,4 +36,7 @@
 |  3.4 | Dodana tablica UC-ova i funkcijskih zahtjeva |Lucijan Grgić| 15.11.2024 |
 |  3.5 | Pojašnjen zahtjev F-022 |Lucijan Grgić| 15.11.2024 |
 |  3.6 | Promijenjen naziv jednog funkcijskog zahtjeva |Lucijan Grgić| 15.11.2024|
+|  3.7 | Uređivanje prikaza aktivnosti grupe |Mirko Bušić| 15.11.2024|
+|  3.8 | Ispravljene pogreške u opisu projektnog zadatka|Mirko Bušić| 15.11.2024|
+|  3.9 | Dodan je opis autentifikacije |Petar Dušević| 15.11.2024|
 

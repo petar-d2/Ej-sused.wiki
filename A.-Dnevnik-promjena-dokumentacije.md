@@ -30,7 +30,7 @@
 |  2.8 | Promjena prikaza aktivnosti grupe na zahtjev |Petar Dušević| 15.11.2024 |
 |  2.9 | Dodavanje još poglavlja u opis projektnog zadatka |Mirko Bušić| 15.11.2024 |
 |  3.0 | Ispravljene pogreške u opisu projektnog zadatka|Vanja Vukmanović | 15.11.2024 |
-|  3.1 | Uređivanje specifikacija zahtjeva sustava |Jakov Piljek | 15.11.2024 |
+|  3.1 | Uređivanje specifikacija zahtjeva sustava 12 promjena |Jakov Piljek | 15.11.2024 |
 |  3.2 | Uređivanje UC-ova | Lucijan Grgić | 15.11.2024 |  
 |  3.3 | Završeno uređivanje UC-ova | Lucijan Grgić | 15.11.2024 |
 |  3.4 | Dodana tablica UC-ova i funkcijskih zahtjeva |Lucijan Grgić| 15.11.2024 |
@@ -39,4 +39,7 @@
 |  3.7 | Uređivanje prikaza aktivnosti grupe |Mirko Bušić| 15.11.2024|
 |  3.8 | Ispravljene pogreške u opisu projektnog zadatka|Mirko Bušić| 15.11.2024|
 |  3.9 | Dodan je opis autentifikacije |Petar Dušević| 15.11.2024|
+|  4.0 | Uređivanje specifikacija zahtjeva sustava 4 promjene|Jakov Piljek| 15.11.2024|
+|  4.1 | Dodavanje opisa tehničkih zahtjeva u opis arhitekture| Mirko Bušić| 15.11.2024|
+|  4.2 | Revizija i lektoriranje |Lucijan Grgić| 15.11.2024|
 

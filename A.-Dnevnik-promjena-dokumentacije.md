@@ -45,4 +45,4 @@
 |  4.3 | Promjena tablice aktivnosti |Mirko Bušić| 15.11.2024|
 |  4.4 | Klarifikcija oko Rendera |Petar Dušević| 15.11.2024|
 |  4.5 | Popravak tipfelera |Mirko Bušić| 15.11.2024|
-
+|  4.6 | Novi raspored dokumentacije po ažuriranom predlošku |Lucijan Grgić| 19.12.2024|

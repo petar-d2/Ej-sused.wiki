@@ -63,14 +63,14 @@
 | **Zaključak i budući rad**     | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
 | **Popis literature**           | 1      | 0      | 0      | 0      | 0      | 0      | 0      | 1               |
 | **Izrada praznog projekta i arhitekture** | 0 | 4      | 0      | 0      | 0      | 2      | 0      | 6               |
-| **Izrada dohvata podataka iz baze** | 5 | 3      | 0      | 0      | 0      | 0      | 0      | 8               |
+| **Izrada dohvata podataka iz baze** | 5 | 3      | 0      | 0      | 0      | 0      | 1      | 9               |
 | **Postavljanje vanjskih sustava** | 0   | 8      | 0      | 0      | 0      | 0      | 1      | 9               |
 | **Dizajniranje stranica**      | 4      | 0      | 10      | 4      | 0      | 0      | 9      | 27              |
-| **Izrada i prikaz funkcionalnosti** | 8 | 8      | 0      | 0      | 0      | 0      | 8      | 24              |
+| **Izrada i prikaz funkcionalnosti** | 8 | 8      | 0      | 0      | 0      | 0      | 10      | 26              |
 | **Izrada modela u aplikaciji** | 1      | 0      | 0      | 0      | 0      | 3      | 0      | 4               |
 | **Izrada baze podataka**       | 1      | 0      | 0      | 0      | 7      | 0      | 0      | 8               |
 | **Spajanje s bazom podataka**  | 1      | 6      | 0      | 0      | 0      | 0      | 0      | 7               |
-| **Testiranje**                 | 2      | 3      | 2      | 1      | 2      | 2      | 2      | 14              |
+| **Testiranje**                 | 2      | 3      | 2      | 1      | 2      | 2      | 3      | 15              |
 | **Deployment**                 | 2      | 6      | 0      | 0      | 0      | 0      | 0      | 8               |
 | **Standardiziranje imena datoteka i komentiranja** | 0 | 0 | 0      | 0      | 0      | 0      | 1      | 1               |
 | **Izrada prezentacije**        | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |

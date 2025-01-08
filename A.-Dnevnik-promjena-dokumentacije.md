@@ -46,3 +46,5 @@
 |  4.4 | Klarifikcija oko Rendera |Petar Dušević| 15.11.2024|
 |  4.5 | Popravak tipfelera |Mirko Bušić| 15.11.2024|
 |  4.6 | Novi raspored dokumentacije po ažuriranom predlošku |Lucijan Grgić| 19.12.2024|
+|  4.7 | Dizajniranje ispita komponenti |Lucijan Grgić| 7.1.2025|
+|  4.8 | Dizajniranje ispita sustava |Lucijan Grgić| 8.1.2025|

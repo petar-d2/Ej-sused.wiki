@@ -1,7 +1,7 @@
 # Dnevnik sastajanja
 1. sastanak
 * Datum: 18. listopad 2024.
-* Prisustvovali: M.Bušić, J.Piljak, L.Grgić, P.Dušević, R.Randić, T.Salopek, V.Vukmanović
+* Prisustvovali: M.Bušić, J.Piljek, L.Grgić, P.Dušević, R.Randić, T.Salopek, V.Vukmanović
 * Teme sastanka:
   * Predstavljanje nove teme za prijedlog
   * Rasprava o novoj temi za prijedlog
@@ -11,7 +11,7 @@
 
 2. sastanak
 * Datum: 8. studenog 2021.
-* Prisustvovali: M.Bušić, J.Piljak, L.Grgić, P.Dušević, R.Randić, T.Salopek, V.Vukmanović
+* Prisustvovali: M.Bušić, J.Piljek, L.Grgić, P.Dušević, R.Randić, T.Salopek, V.Vukmanović
 * Teme sastanka:
   * Rasprava o organizaciji koda i implementaciji
   * Rasprava o deploy-u aplikacije
@@ -19,7 +19,7 @@
 
 3. sastanak
 * Datum: 15. studenog 2021.
-* Prisustvovali: M.Bušić, J.Piljak, L.Grgić, P.Dušević, R.Randić, T.Salopek, V.Vukmanović
+* Prisustvovali: M.Bušić, J.Piljek, L.Grgić, P.Dušević, R.Randić, T.Salopek, V.Vukmanović
 * Teme sastanka:
   * Provjera i opisivanje napravljenog do sada, te planiranje sljedećeg tjedna
   * Dogovor oko funkcionalnosti za prvu predaju

@@ -10,7 +10,7 @@
   * Dogovor o tehnologijama koje ćemo koristiti
 
 2. sastanak
-* Datum: 8. studenog 2021.
+* Datum: 8. studenog 2024.
 * Prisustvovali: M.Bušić, J.Piljek, L.Grgić, P.Dušević, R.Randić, T.Salopek, V.Vukmanović
 * Teme sastanka:
   * Rasprava o organizaciji koda i implementaciji
@@ -18,12 +18,18 @@
   * Provjera napravljenog do sada i dogovor oko daljnjih koraka
 
 3. sastanak
-* Datum: 15. studenog 2021.
+* Datum: 15. studenog 2024.
 * Prisustvovali: M.Bušić, J.Piljek, L.Grgić, P.Dušević, R.Randić, T.Salopek, V.Vukmanović
 * Teme sastanka:
   * Provjera i opisivanje napravljenog do sada, te planiranje sljedećeg tjedna
   * Dogovor oko funkcionalnosti za prvu predaju
   * Rasprava o načinu izvedbe funkcionalnosti za prvu predaju
+
+4. sastanak
+* Datum: 14. ssiječnja 2021.
+* Prisustvovali: M.Bušić, L.Grgić
+* Teme sastanka:
+  * Provjera napravljenog do sada, razrada ispitnih slučajeva za komponente i sustav
 
 # Plan rada
 

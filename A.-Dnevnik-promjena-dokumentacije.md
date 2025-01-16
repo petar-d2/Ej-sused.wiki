@@ -50,3 +50,4 @@
 |  4.8 | Dizajniranje ispita sustava |Lucijan Grgić| 8.1.2025|
 |  4.9 | Dodatno dizajniranje i uređivanje ispitnih slučajeva |Lucijan Grgić| 9.1.2025|
 |  5.0 | Dodan sastanak |Mirko Bušić| 14.1.2025|
+|  5.1 | Usklađivanje dokumentacije testova s njihovim kodom |Lucijan Grgić| 16.1.2025|

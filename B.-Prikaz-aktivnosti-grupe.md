@@ -49,7 +49,7 @@
 
 | **Aktivnost**                  | **MB** | **PD** | **RR** | **JP** | **LG** | **TS** | **VV** | **Ukupno sati** |
 |--------------------------------|--------|--------|--------|--------|--------|--------|--------|-----------------|
-| **Upravljanje projektom**      | 5      | 3      | 0      | 0      | 0      | 3      | 0      | 11              |
+| **Upravljanje projektom**      | 6      | 3      | 0      | 0      | 0      | 3      | 0      | 12              |
 | **Opis projektnog zadatka**    | 1      | 0      | 0      | 0      | 2      | 2      | 1      | 6               |
 | **Funkcionalni zahtjevi**      | 3      | 0      | 0      | 1      | 0      | 0      | 0      | 4               |
 | **Opis pojedinih obrazaca**    | 2      | 0      | 0      | 2      | 4      | 0      | 0      | 8               |
@@ -63,7 +63,7 @@
 | **Dijagram aktivnosti**        | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
 | **Dijagram komponenti**        | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
 | **Korištene tehnologije i alati** | 0    | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
-| **Ispitivanje programskog rješenja** | 0 | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
+| **Ispitivanje programskog rješenja** | 12 | 0      | 0      | 0      | 0      | 0      | 0      | 12               |
 | **Upute za puštanje u pogon**  | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
 | **Dnevnik sastajanja**         | 1      | 0      | 0      | 0      | 0      | 0      | 0      | 1               |
 | **Zaključak i budući rad**     | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
@@ -72,11 +72,11 @@
 | **Izrada dohvata podataka iz baze** | 5 | 3      | 0      | 0      | 0      | 0      | 3      | 11               |
 | **Postavljanje vanjskih sustava** | 0   | 8      | 0      | 0      | 0      | 0      | 1      | 9               |
 | **Dizajniranje stranica**      | 4      | 0      | 10      | 4      | 0      | 0      | 12      | 30              |
-| **Izrada i prikaz funkcionalnosti** | 8 | 8      | 0      | 0      | 0      | 0      | 14      | 30              |
+| **Izrada i prikaz funkcionalnosti** | 24 | 8      | 0      | 0      | 0      | 0      | 14      | 46              |
 | **Izrada modela u aplikaciji** | 1      | 0      | 0      | 0      | 0      | 3      | 0      | 4               |
 | **Izrada baze podataka**       | 1      | 0      | 0      | 0      | 7      | 0      | 0      | 8               |
 | **Spajanje s bazom podataka**  | 1      | 6      | 0      | 0      | 0      | 0      | 0      | 7               |
-| **Testiranje**                 | 2      | 3      | 2      | 1      | 2      | 2      | 3      | 15              |
+| **Testiranje**                 | 3      | 3      | 2      | 1      | 2      | 2      | 3      | 16              |
 | **Deployment**                 | 2      | 6      | 0      | 0      | 0      | 0      | 0      | 8               |
 | **Standardiziranje imena datoteka i komentiranja** | 0 | 0 | 0      | 0      | 0      | 0      | 1      | 1               |
 | **Izrada prezentacije**        | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |

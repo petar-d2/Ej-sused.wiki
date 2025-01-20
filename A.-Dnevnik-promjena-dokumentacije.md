@@ -51,3 +51,4 @@
 |  4.9 | Dodatno dizajniranje i uređivanje ispitnih slučajeva |Lucijan Grgić| 9.1.2025|
 |  5.0 | Dodan sastanak |Mirko Bušić| 14.1.2025|
 |  5.1 | Usklađivanje dokumentacije testova s njihovim kodom |Lucijan Grgić| 16.1.2025|
+|  5.2 | Dodavanje u dnevnik rada |Mirko Bušić| 20.1.2025|

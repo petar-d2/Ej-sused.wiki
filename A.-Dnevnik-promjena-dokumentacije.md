@@ -53,3 +53,4 @@
 |  5.1 | Usklađivanje dokumentacije testova s njihovim kodom |Lucijan Grgić| 16.1.2025|
 |  5.2 | Dodavanje u dnevnik rada |Mirko Bušić| 20.1.2025|
 |  5.3 | Finaliziranje ispita komponenti; Testiranje |Lucijan Grgić| 21.1.2025|
+|  5.4 | Popravak testova; update opisa projekta |Lucijan Grgić| 22.1.2025|

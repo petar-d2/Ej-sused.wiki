@@ -54,3 +54,4 @@
 |  5.2 | Dodavanje u dnevnik rada |Mirko Bušić| 20.1.2025|
 |  5.3 | Finaliziranje ispita komponenti; Testiranje |Lucijan Grgić| 21.1.2025|
 |  5.4 | Popravak testova; update opisa projekta |Lucijan Grgić| 22.1.2025|
+|  5.5 | Dodana stranica uputa za pokretanje i nekoliko revizija |Lucijan Grgić| 22.1.2025|

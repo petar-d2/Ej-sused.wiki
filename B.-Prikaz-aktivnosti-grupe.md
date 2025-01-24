@@ -26,7 +26,7 @@
   * Rasprava o načinu izvedbe funkcionalnosti za prvu predaju
 
 4. sastanak
-* Datum: 14. ssiječnja 2021.
+* Datum: 14. siječnja 2021.
 * Prisustvovali: M.Bušić, L.Grgić
 * Teme sastanka:
   * Provjera napravljenog do sada, razrada ispitnih slučajeva za komponente i sustav

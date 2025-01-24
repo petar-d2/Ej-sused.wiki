@@ -58,15 +58,15 @@
 | **Opis ostalih zahtjeva**      | 1      | 0      | 0      | 0      | 0      | 0      | 0      | 1               |
 | **Arhitektura i dizajn sustava** | 0     | 4      | 0      | 0      | 1      | 2      | 0      | 7              |
 | **Baza podataka**              | 0      | 0      | 0      | 0      | 6      | 0      | 0      | 6               |
-| **Dijagram razreda**           | 0      | 0      | 0      | 0      | 4      | 0      | 0      | 4               |
-| **Dijagram stanja**            | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
-| **Dijagram aktivnosti**        | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
-| **Dijagram komponenti**        | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
+| **Dijagram razreda**           | 0      | 0      | 0      | 0      | 5      | 0      | 0      | 5               |
+| **Dijagram stanja**            | 0      | 0      | 0      | 4      | 0      | 0      | 0      | 4               |
+| **Dijagram aktivnosti**        | 0      | 0      | 0      | 4      | 0      | 0      | 0      | 4               |
+| **Dijagram komponenti**        | 0      | 0      | 0      | 4      | 0      | 0      | 0      | 4               |
 | **Korištene tehnologije i alati** | 2    | 0      | 0      | 0      | 2      | 0      | 0      | 4              |
-| **Ispitivanje programskog rješenja** | 12 | 0      | 0      | 0      | 10      | 0      | 0      | 22           |
-| **Upute za puštanje u pogon**  | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
+| **Ispitivanje programskog rješenja** | 12 | 0      | 2      | 0      | 10      | 0      | 0      | 24           |
+| **Upute za puštanje u pogon**  | 1      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
 | **Dnevnik sastajanja**         | 1      | 0      | 0      | 0      | 0      | 0      | 0      | 1               |
-| **Zaključak i budući rad**     | 0      | 0      | 0      | 0      | 0      | 0      | 0      | 0               |
+| **Zaključak i budući rad**     | 0      | 0      | 0      | 0      | 2     | 0      | 0      | 2               |
 | **Popis literature**           | 1      | 0      | 0      | 0      | 0      | 0      | 0      | 1               |
 | **Izrada praznog projekta i arhitekture** | 0 | 4      | 0      | 0      | 0      | 2      | 0      | 6         |
 | **Izrada dohvata podataka iz baze** | 5 | 3      | 0      | 0      | 0      | 0      | 3      | 11              |

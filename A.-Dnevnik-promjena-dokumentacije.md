@@ -55,5 +55,6 @@
 |  5.3 | Finaliziranje ispita komponenti; Testiranje |Lucijan Grgić| 21.1.2025|
 |  5.4 | Popravak testova; update opisa projekta |Lucijan Grgić| 22.1.2025|
 |  5.5 | Dodana stranica uputa za pokretanje i nekoliko revizija |Lucijan Grgić| 22.1.2025|
+|  5.6 | Završavanje dokumentacije | 24.1.2025.|
 |  6.0 | Dodani dijagrami stanja, aktivnosti, komponenata i razmještaja i njihovi opisi |Jakov Piljek| 24.1.2025|
-|  6.0 |Promjena u dnevniku rada te zaključku|Mirko Bušić| 24.1.2025|
+|  6.1 | Promjena u dnevniku rada te zaključku |Mirko Bušić| 24.1.2025|

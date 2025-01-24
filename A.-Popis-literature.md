@@ -2,3 +2,4 @@
 2. The Unified Modeling Language, https://www.uml-diagrams.org/
 3. Astah Community, http://astah.net/editions/uml-new
 4. Stack Overflow, https://stackoverflow.com/
+5. Django dokumentacija, https://docs.djangoproject.com/en/5.1/
